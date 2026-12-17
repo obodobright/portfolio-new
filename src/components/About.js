@@ -1,43 +1,19 @@
-import Image from "next/image";
-
-const About = () => {
+export default function About() {
   return (
-    <section id="about" className="py-20 bg-white dark:bg-gray-800">
-      <div className="container mx-auto px-6">
-        <h2 className="text-4xl font-bold text-center mb-12 gradient-text animate-fade-in">
-          About Me
-        </h2>
-        <div className="flex flex-col lg:flex-row items-center gap-12">
-          <div className="lg:w-1/2 space-y-6 animate-slide-in">
-            <p className="text-lg text-gray-600 dark:text-gray-300">
-              I&apos;m a passionate Full Stack Developer with expertise in building modern web
-              applications. My journey in web development started with a curiosity for creating
-              interactive experiences on the internet, and that passion has grown into a
-              professional pursuit of excellence.
-            </p>
-            <p className="text-gray-600 dark:text-gray-300">
-              When I&apos;m not coding, you can find me exploring new technologies, contributing to
-              open-source projects, or sharing my knowledge through technical blog posts.
-            </p>
-            <div className="flex flex-wrap gap-4">
-              <span className="px-4 py-2 bg-blue-100 dark:bg-blue-900 text-blue-600 dark:text-blue-300 rounded-full text-sm">
-                React
-              </span>
-              <span className="px-4 py-2 bg-blue-100 dark:bg-blue-900 text-blue-600 dark:text-blue-300 rounded-full text-sm">
-                Next.js
-              </span>
-              <span className="px-4 py-2 bg-blue-100 dark:bg-blue-900 text-blue-600 dark:text-blue-300 rounded-full text-sm">
-                JavaScript
-              </span>
-              <span className="px-4 py-2 bg-blue-100 dark:bg-blue-900 text-blue-600 dark:text-blue-300 rounded-full text-sm">
-                TypeScript
-              </span>
-            </div>
+    <section id="about" className="section">
+      <div className="shell about-grid">
+        <div className="reveal"><p className="eyebrow">01 / About</p><h2 className="section-heading" style={{ marginTop: 22 }}>A wider view of<br />how things work.</h2></div>
+        <div className="about-copy reveal delay-1">
+          <p>My path into software began with the study of <strong>History</strong>—a discipline that taught me to look for context, patterns and the forces behind change. I bring that same curiosity to the products and systems I build.</p>
+          <p>Today, I work across the stack: shaping interfaces, building APIs and connecting the pieces that make an application useful and dependable. Projects in fintech, analytics, events and business technology have strengthened my product perspective alongside my engineering practice.</p>
+          <p>I care about the foundations as much as the feature: clear boundaries, maintainable code, reliable integrations and decisions that make sense for the people using the product.</p>
+          <div className="about-facts">
+            <div className="fact"><strong>Product-minded</strong><span>Engineering with context</span></div>
+            <div className="fact"><strong>Full-stack</strong><span>From interface to API</span></div>
+            <div className="fact"><strong>Lagos, Nigeria</strong><span>Working across borders</span></div>
           </div>
         </div>
       </div>
     </section>
   );
-};
-
-export default About;
+}
